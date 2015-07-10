@@ -1,6 +1,6 @@
 {
 	"name": "Latest",
-	"description": "Work in progress... (for MC 1.8.7)",
+	"description": "Latest snapshot of MinetickMod (for MC 1.8.7)",
 	"refs": {
 		"BuildData": "c48104cb841f7e7740aced01792b5aa79bed4278",
 		"Bukkit": "35e31b809cff79449800c0b56e86cc194fa2f44c",
