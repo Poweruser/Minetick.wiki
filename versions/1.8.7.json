@@ -1,10 +1,10 @@
 {
 	"name": "Latest",
-	"description": "MinetickMod for MC 1.8.7, Last change: 10.07.2015",
+	"description": "MinetickMod for MC 1.8.7, Last change: 21.07.2015",
 	"refs": {
 		"BuildData": "c48104cb841f7e7740aced01792b5aa79bed4278",
-		"Bukkit": "35e31b809cff79449800c0b56e86cc194fa2f44c",
-		"CraftBukkit": "f27339caf8d7d656919518c6e8933d3ce9af0840",
-		"Minetick": "0d213440f20b8ff76a462115195ef21a5b20c1ad"
+		"Bukkit": "3e3e3430e2baf9d07bedad2dd2cc601d9bb7322b",
+		"CraftBukkit": "58d972f1ddc6fad892e7b7cee0ae1290a1bfe459",
+		"Minetick": "b90b4ed19481ef182746a772354c6806ce2348b2"
 	}
 }
