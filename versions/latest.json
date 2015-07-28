@@ -1,10 +1,10 @@
 {
 	"name": "Latest",
-	"description": "Latest snapshot of MinetickMod (for MC 1.8.7), Last change: 21.07.2015",
+	"description": "Latest snapshot of MinetickMod (for MC (Pre-)Release 1.8.8), Last change: 28.07.2015",
 	"refs": {
-		"BuildData": "c48104cb841f7e7740aced01792b5aa79bed4278",
-		"Bukkit": "3e3e3430e2baf9d07bedad2dd2cc601d9bb7322b",
-		"CraftBukkit": "58d972f1ddc6fad892e7b7cee0ae1290a1bfe459",
-		"Minetick": "b90b4ed19481ef182746a772354c6806ce2348b2"
+		"BuildData": "edb83b57eae2a26f058276ba19babda5a5acac1b",
+		"Bukkit": "643b7d56fb3f6040df9b3f4eb559beb44153f165",
+		"CraftBukkit": "de5c26123fcb6294e77ec916d91635c3f18982ee",
+		"Minetick": "5e4f804638a970de006000b029051a1152dec0cc"
 	}
 }
